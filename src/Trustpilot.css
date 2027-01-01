@@ -1,0 +1,120 @@
+.trustpilot-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  text-align: center;
+}
+
+.trustpilot-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  text-decoration: none;
+  color: oklch(var(--foreground));
+}
+
+.trustpilot-logo-mark {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: #00b67a;
+}
+
+.trustpilot-logo-text {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: oklch(var(--foreground));
+}
+
+.trustpilot-rating {
+  display: flex;
+  gap: 0.24rem;
+  padding: 0.15rem 0;
+  --trustpilot-empty: #dcdce6;
+  --trustpilot-fill: #00b67a;
+}
+
+.trustpilot-star {
+  position: relative;
+  display: block;
+  width: 1.45rem;
+  height: 1.45rem;
+}
+
+.trustpilot-half {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  z-index: 2;
+  cursor: pointer;
+  margin: 0;
+}
+
+.trustpilot-half-start {
+  left: 0;
+}
+
+.trustpilot-half-end {
+  right: 0;
+}
+
+.trustpilot-half-end::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(100% + 0.24rem);
+}
+
+.trustpilot-half input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  appearance: none;
+}
+
+.trustpilot-star-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: var(--trustpilot-empty);
+  pointer-events: none;
+}
+
+.trustpilot-star-on {
+  fill: var(--trustpilot-fill);
+}
+
+.trustpilot-star:has(input:focus-visible) {
+  outline: 2px solid var(--trustpilot-fill);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.trustpilot-summary {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  line-height: 1.3;
+  color: oklch(var(--foreground));
+  text-decoration: none;
+}
+
+.trustpilot-summary strong {
+  font-weight: 700;
+}
+
+.trustpilot-dot {
+  opacity: 0.45;
+}
+
+.trustpilot-reviews {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
